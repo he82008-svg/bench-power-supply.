@@ -1,0 +1,10 @@
+Ref,Description,Value,Package,Qty,Manufacturer,MPN,Supplier,Notes
+U1,Microcontroller module,ESP32-WROOM-32E,Module,1,Espressif,,,Control and UI
+U2,Sync buck controller,TBD,TBD,1,,,,Output stage 0-36V/5A
+Q1/Q2,Power MOSFETs,TBD,TBD,2,,,,High-side and low-side
+L1,Output inductor,TBD,TBD,1,,,,Size for ripple current at 5A
+C_OUT,Output capacitors,TBD,TBD,1,,,,Low ESR
+R_SENSE,Current sense resistor,TBD,TBD,1,,,,Kelvin connection
+U3,Current/voltage monitor,TBD,TBD,1,,,,Metering
+DISP1,Display,TBD,TBD,1,,,,UI
+SMPS1,Primary SMPS module,36-40V,Module,1,,,,Isolated front end
